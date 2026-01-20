@@ -1,0 +1,12 @@
+# Configuración del Sistema de Delivery
+app_name: "FastDelivery_App"
+version: "1.0.0"
+
+# Parámetros de Calidad (Métricas)
+timeout_seconds: 3
+max_retry_attempts: 3
+
+# Simulación de Seguridad (Parte C)
+auth:
+  two_factor_enabled: true  # Cambiar a true activa el flujo de seguridad
+  provider: "Twilio_SMS"
